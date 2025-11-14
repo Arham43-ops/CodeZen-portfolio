@@ -1,4 +1,4 @@
-# Dev Portfolio
+# AsyncPrime Portfolio
 
 A modern and responsive portfolio website built with Next.js and Tailwind CSS. This portfolio showcases my projects, skills, and professional experience with a clean, modern design.
 
@@ -27,7 +27,7 @@ A modern and responsive portfolio website built with Next.js and Tailwind CSS. T
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Arham43-ops/Dev-portfolio.git
+   git clone https://github.com/Arham43-ops/AsyncPrime-portfolio.git
    ```
 
 2. Install dependencies:
