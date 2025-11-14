@@ -123,18 +123,79 @@ export const config = {
     ],
     experiences: [
         {
-            position: "Web Developer",
-            company: "Freelance",
-            period: "2022 - Present",
-            location: "Ahmedabad, Gujarat, India",
-            description: "Developing modern, responsive web applications with focus on user experience and performance. Working with cutting-edge technologies to build scalable web solutions for various clients.",
+            position: "Freelance Web Developer",
+            company: "Self-employed",
+            period: "Nov 2025 - Present",
+            location: "India • Remote",
+            description: "Developing modern, responsive web applications with focus on user experience and performance. Specializing in full-stack development using cutting-edge technologies to build scalable web solutions for various clients.",
             responsibilities: [
                 "Building responsive and interactive web applications using HTML5, CSS3, and JavaScript",
-                "Developing backend systems using Django, PHP, and .NET frameworks",
-                "Implementing database solutions with MySQL, SQLite3, and Firebase",
-                "Creating e-commerce platforms, chatbots, and data analysis applications"
+                "Developing modern web applications using React, Next.js, and Node.js",
+                "Creating custom web solutions tailored to client requirements",
+                "Implementing best practices for web performance and SEO optimization",
+                "Collaborating with clients to deliver high-quality digital experiences"
             ],
-            technologies: ["Django", "Python", "PHP", "C#", "JavaScript", "MySQL", "SQLite3"]
+            technologies: ["HTML5", "CSS3", "JavaScript", "React", "Next.js", "Node.js", "Web Development"]
+        },
+        {
+            position: "Data Entry Specialist",
+            company: "Injala",
+            period: "Aug 2025 - Nov 2025",
+            location: "India • On-site",
+            description: "Managed and processed large volumes of data with high accuracy and efficiency. Worked as a full-time specialist ensuring data integrity and maintaining quality standards for business operations.",
+            responsibilities: [
+                "Processing and entering large volumes of data with 99%+ accuracy",
+                "Maintaining data quality standards and performing regular audits",
+                "Collaborating with team members to meet daily and weekly targets",
+                "Implementing data validation procedures to ensure consistency",
+                "Supporting database management and data migration projects"
+            ],
+            technologies: ["Data Processing", "Database Management", "Quality Assurance", "Excel", "Data Validation"]
+        },
+        {
+            position: "Project Manager",
+            company: "Freelance",
+            period: "Dec 2024 - Aug 2025",
+            location: "India • Remote",
+            description: "Led and coordinated multiple freelance projects simultaneously, ensuring timely delivery and client satisfaction. Managed project timelines, resources, and stakeholder communications for various web development and digital projects.",
+            responsibilities: [
+                "Managing multiple client projects from initiation to completion",
+                "Coordinating with development teams and ensuring project milestones",
+                "Maintaining client relationships and handling project communications",
+                "Creating project timelines, budgets, and resource allocation plans",
+                "Implementing agile methodologies to improve project efficiency"
+            ],
+            technologies: ["Django", "Python", "Project Management", "Agile Methodologies", "Client Relations"]
+        },
+        {
+            position: "Online Business Manager",
+            company: "Genuine bags",
+            period: "Nov 2023 - May 2025",
+            location: "Ahmedabad, Gujarat, India • Hybrid",
+            description: "Managed comprehensive online business operations for an e-commerce company specializing in genuine bags. Oversaw digital marketing strategies, inventory management, and customer service operations to drive business growth.",
+            responsibilities: [
+                "Managing end-to-end e-commerce operations and online sales channels",
+                "Developing and implementing digital marketing strategies",
+                "Overseeing inventory management and supply chain coordination",
+                "Analyzing sales data and market trends to optimize business performance",
+                "Leading customer service initiatives to improve satisfaction rates"
+            ],
+            technologies: ["E-commerce", "Digital Marketing", "Inventory Management", "Analytics", "Customer Service"]
+        },
+        {
+            position: "Data Manager",
+            company: "Spectrum Travel & Tours Inc.",
+            period: "Jun 2023 - Nov 2023",
+            location: "Ahmedabad, Gujarat, India • On-site",
+            description: "Managed comprehensive data systems for a travel and tours company, ensuring accurate customer information, booking data, and operational metrics. Implemented data management best practices to support business decision-making.",
+            responsibilities: [
+                "Managing customer databases and booking information systems",
+                "Implementing data backup and recovery procedures",
+                "Creating reports and analytics for business intelligence",
+                "Ensuring data compliance with travel industry regulations",
+                "Coordinating with different departments for data integration"
+            ],
+            technologies: ["Database Management", "Data Analytics", "Reporting", "Travel Industry Systems", "Data Compliance"]
         }
     ],
     contactInfo: [
