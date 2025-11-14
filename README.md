@@ -50,17 +50,7 @@ A modern and responsive portfolio website built with Next.js and Tailwind CSS. T
 
 Edit the `config.js` file to customize your personal information, social links, and project details.
 
-## Deployment
-
-Deploy on Vercel or any other platform that supports Next.js:
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/git/external?repository-url=https://github.com/Arham43-ops/Dev-portfolio.git)
-
 ## License
 
 This project is licensed under the MIT License.
    ```
-
-
-
-![Demo](images/Screenshot_1.png)
