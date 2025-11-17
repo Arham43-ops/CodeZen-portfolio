@@ -3,6 +3,7 @@ import React from 'react'
 import HeroSection from './components/HeroSection'
 import GithubProjects from './components/GithubProjects'
 import SkillsSection from './components/Skills'
+import ServicesSection from './components/Services'
 import ExperienceSection from './components/Experience'
 import Link from 'next/link'
 import { motion } from 'framer-motion'
@@ -12,6 +13,7 @@ const Home = () => {
   return (
     <div>
       <HeroSection />
+      <ServicesSection />
       <ExperienceSection />
       <GithubProjects />
       <SkillsSection />

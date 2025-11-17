@@ -11,6 +11,7 @@ export const config = {
     },
     NAV_ITEMS: [
         { href: '/projects', label: 'Projects' },
+        { href: '/services', label: 'Services' },
         { href: '/contact', label: 'Contact' }
     ],
     recentTracks: true, // Enable/disable Spotify recent tracks
@@ -119,6 +120,68 @@ export const config = {
                 { name: ".NET", level: "Advanced" },
                 { name: "Streamlit", level: "Intermediate" }
             ]
+        }
+    ],
+    services: [
+        {
+            title: "Web Design",
+            icon: "HiPaintBrush",
+            description: "Creating stunning, user-centric designs that captivate and convert",
+            features: [
+                "UI/UX Design",
+                "Responsive Design",
+                "Prototyping & Wireframing",
+                "Design Systems",
+                "User Research",
+                "A/B Testing"
+            ],
+            color: "bg-purple-500/10",
+            iconColor: "text-purple-500"
+        },
+        {
+            title: "Web Development",
+            icon: "HiCode",
+            description: "Building modern, scalable web applications with cutting-edge technologies",
+            features: [
+                "Frontend Development",
+                "Backend Development",
+                "Full-Stack Solutions",
+                "API Development",
+                "Database Design",
+                "Performance Optimization"
+            ],
+            color: "bg-blue-500/10",
+            iconColor: "text-blue-500"
+        },
+        {
+            title: "Graphic Design",
+            icon: "HiSparkles",
+            description: "Crafting visually compelling graphics that communicate your brand message",
+            features: [
+                "Logo Design",
+                "Brand Identity",
+                "Marketing Materials",
+                "Social Media Graphics",
+                "Print Design",
+                "Digital Illustrations"
+            ],
+            color: "bg-emerald-500/10",
+            iconColor: "text-emerald-500"
+        },
+        {
+            title: "MS Office Solutions",
+            icon: "HiDocumentText",
+            description: "Professional document creation and data management using Microsoft Office",
+            features: [
+                "Excel spreadsheets & dashboards",
+                "Word document formatting",
+                "PowerPoint presentations",
+                "Data analysis & reporting",
+                "Template creation",
+                "Document automation"
+            ],
+            color: "bg-orange-500/10",
+            iconColor: "text-orange-500"
         }
     ],
     experiences: [
