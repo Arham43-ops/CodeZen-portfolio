@@ -103,7 +103,7 @@ const ServiceCard = ({ service, index }) => {
                             className="pt-6 border-t border-zinc-800/50"
                         >
                             <p className="text-primary/70 text-sm mb-4">
-                                Ready to bring your project to life? Let's discuss how I can help with {service.title.toLowerCase()}.
+                                Ready to bring your project to life? Let&apos;s discuss how I can help with {service.title.toLowerCase()}.
                             </p>
                             <motion.button
                                 whileHover={{ scale: 1.05 }}
