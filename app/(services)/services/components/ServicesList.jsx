@@ -1,41 +1,12 @@
 "use client"
 import React from 'react';
 import { motion } from 'framer-motion';
-import { HiOutlinePencilAlt, HiOutlineCode, HiOutlineSparkles, HiOutlineDocumentText } from 'react-icons/hi';
-
-const containerAnimation = {
-    hidden: { opacity: 0 },
-    show: {
-        opacity: 1,
-        transition: {
-            staggerChildren: 0.2
-        }
-    }
-};
-
-const itemAnimation = {
-    hidden: { opacity: 0, y: 30 },
-    show: {
-        opacity: 1,
-        y: 0,
-        transition: {
-            duration: 0.6,
-            ease: [0.23, 1, 0.32, 1]
-        }
-    }
-};
-
-const getIcon = (iconName) => {
-    const icons = {
-        HiPaintBrush: <HiOutlinePencilAlt />,
-        HiCode: <HiOutlineCode />,
-        HiSparkles: <HiOutlineSparkles />,
-        HiDocumentText: <HiOutlineDocumentText />
-    }
-    return icons[iconName] || <HiOutlinePencilAlt />
-};
+import Link from 'next/link';
+import { getIcon } from '@/lib/icons';
+import { containerAnimation, itemAnimation } from '@/app/(projects)/projects/components/Animations';
 
 const ServiceCard = ({ service, index }) => {
+    const Icon = getIcon(service.icon);
     return (
         <motion.div
             variants={itemAnimation}
@@ -61,7 +32,7 @@ const ServiceCard = ({ service, index }) => {
                         className={`inline-flex p-4 rounded-2xl ${service.color} mb-6 group-hover:scale-110 transition-transform duration-300`}
                     >
                         <div className={`w-8 h-8 ${service.iconColor}`}>
-                            {getIcon(service.icon)}
+                            <Icon />
                         </div>
                     </motion.div>
 
@@ -105,17 +76,18 @@ const ServiceCard = ({ service, index }) => {
                             <p className="text-primary/70 text-sm mb-4">
                                 Ready to bring your project to life? Let&apos;s discuss how I can help with {service.title.toLowerCase()}.
                             </p>
-                            <motion.button
-                                whileHover={{ scale: 1.05 }}
-                                whileTap={{ scale: 0.95 }}
-                                className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-primary/10 hover:bg-primary/20 border border-primary/30 hover:border-primary/50 text-primary text-sm font-medium transition-all duration-300"
-                                onClick={() => window.location.href = '/contact'}
-                            >
-                                <span>Get Started</span>
-                                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                                </svg>
-                            </motion.button>
+                            <Link href={`/services/${service.slug}`}>
+                                <motion.button
+                                    whileHover={{ scale: 1.05 }}
+                                    whileTap={{ scale: 0.95 }}
+                                    className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-primary/10 hover:bg-primary/20 border border-primary/30 hover:border-primary/50 text-primary text-sm font-medium transition-all duration-300"
+                                >
+                                    <span>Get Started</span>
+                                    <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                                    </svg>
+                                </motion.button>
+                            </Link>
                         </motion.div>
                     </div>
                 </div>

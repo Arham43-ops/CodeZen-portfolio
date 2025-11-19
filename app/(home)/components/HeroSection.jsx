@@ -8,6 +8,7 @@ import Link from 'next/link';
 import { BackgroundPresets } from '@/components/ui/background-effects';
 import { motion } from 'framer-motion';
 import SkillsShowcase from './SkillsShowcase';
+import Image from 'next/image';
 
 const containerAnimation = {
   hidden: { opacity: 0 },
@@ -62,6 +63,15 @@ const HeroSection = () => {
           >
             <HiCode className="w-5 h-5" />
             <span className="text-sm font-medium">Welcome to my portfolio</span>
+          </motion.div>
+          <motion.div variants={itemAnimation} className="flex justify-center">
+            <Image
+              src="/profile.jpg"
+              alt="Developer's Profile"
+              width={120}
+              height={120}
+              className="rounded-full border-4 border-primary/20 shadow-lg"
+            />
           </motion.div>
 
           <div className="space-y-4">

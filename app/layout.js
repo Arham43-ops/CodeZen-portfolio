@@ -15,14 +15,38 @@ const geistSans = localFont({
 });
 
 export const metadata = {
-  title: "Arham Topiwala\'s Portfolio",
-  icons:{
-icon: "/logo.png"
+  metadataBase: new URL('https://asyncprime.netlify.app/'), 
+  title: "Arham's Portfolio",
+  icons: {
+    icon: "/logo.png"
   },
   description: "Experienced web developer specializing in modern web technologies. View my projects, skills, and experience.",
   keywords: "web developer, fullstack developer, backend developer, frontend developer, web development, JavaScript, PHP, Python, C#, Django, portfolio",
-  author: "Arham Topiwala",
+  author: "Arham",
   robots: "index, follow",
+  openGraph: {
+    title: "Arham's Portfolio",
+    description: "Experienced web developer specializing in modern web technologies. View my projects, skills, and experience.",
+    url: "https://asyncprime.netlify.app/", 
+    siteName: "Arham's Portfolio",
+    images: [
+      {
+        url: "/Logo_main.png", 
+        width: 1200,
+        height: 630,
+        alt: "Arham's Portfolio Thumbnail",
+      },
+    ],
+    locale: "en_US",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Arham's Portfolio",
+    description: "Experienced web developer specializing in modern web technologies. View my projects, skills, and experience.",
+    creator: "@ofc.not_arham", // Replace with your Twitter handle
+    images: ["/Logo_main.png"], // Path to your Twitter image
+  },
 };
 
 export default function RootLayout({ children }) {

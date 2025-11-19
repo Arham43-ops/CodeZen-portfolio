@@ -65,7 +65,14 @@ const SkillCard = ({ skill, bgClass }) => {
                     )}
                 </div>
 
-                <div className="h-1.5 bg-zinc-800/50 rounded-full overflow-hidden">
+                <div
+                    className="h-1.5 bg-zinc-800/50 rounded-full overflow-hidden"
+                    role="progressbar"
+                    aria-label={`${skill.name} proficiency`}
+                    aria-valuenow={levelPercentage}
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                >
                     <motion.div
                         initial={{ width: 0 }}
                         whileInView={{ width: `${levelPercentage}%` }}

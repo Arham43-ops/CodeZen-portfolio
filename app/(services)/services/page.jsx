@@ -1,7 +1,7 @@
 "use client"
 import React from 'react';
 import BackgroundEffects from '@/components/ui/background-effects';
-import { config } from '@/config';
+import { services } from '@/lib/services';
 import SectionTitle from './components/SectionTitle';
 import { ServicesList } from './components/ServicesList';
 
@@ -18,7 +18,7 @@ const ServicesPage = () => {
 
                 <div className="relative">
                     <SectionTitle />
-                    <ServicesList services={config.services} />
+                    <ServicesList services={services} />
                 </div>
             </div>
         </section>
