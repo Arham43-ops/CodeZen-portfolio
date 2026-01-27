@@ -49,8 +49,3 @@ A modern and responsive portfolio website built with Next.js and Tailwind CSS. T
 ## Configuration
 
 Edit the `config.js` file to customize your personal information, social links, and project details.
-
-## License
-
-This project is licensed under the MIT License.
-   ```
