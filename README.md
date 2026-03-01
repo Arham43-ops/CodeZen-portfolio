@@ -1,4 +1,4 @@
-# AsyncPrime Portfolio
+# Next.js Portfolio
 
 A modern and responsive portfolio website built with Next.js and Tailwind CSS. This portfolio showcases my projects, skills, and professional experience with a clean, modern design.
 
